@@ -8,3 +8,9 @@ More details on: https://docs.microsoft.com/en-us/windows/wsl/compare-versions#a
 To get IP address of your Ubuntu machine, execute below command in Ubuntu shell:
 
 `ip addr | grep eth0`
+
+Provide the IP address in producer config in your code.
+
+**Note:** After this, if you get localDomain resolution exception, edit your server properties and enable `listeners` property with below syntax
+
+`listeners=PLAINTEXT://<ip_address>:<port_number>`
