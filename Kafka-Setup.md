@@ -1,9 +1,9 @@
-# Prerequisites
+## Prerequisites
 * Kafka Binary 
 * JDK
 * Scala SDK
 
-# Installing Kafka binary
+## Installing Kafka binary
 To install Kafka binary on linux server, you can either download the package or execute below command directly from bash. Please note, the instructions are with 2.7.0 version, but should not differ for later versions. You can download latest stable version.
 
 1. Download latest version from Apache https://kafka.apache.org/downloads.
@@ -14,7 +14,7 @@ To install Kafka binary on linux server, you can either download the package or 
 
 > `tar -xvzf kafka_2.13-2.7.0.tgz`
 
-# Useful scripts to trigger kafka functionalities(packaged)
+## Useful scripts to trigger kafka functionalities(packaged)
 > * **Start Zookeeper Server:** `bin/zookeeper-server-start.sh config/zookeeper.properties`
 > * **Start Kafka Server:** `bin/kafka-server-start.sh config/server.properties`
 > * **Create Kafka Topic:** `bin/kafka-topics.sh --create --topic my_topic --zookeeper localhost:2181 --partitions 1 --rep
