@@ -3,6 +3,8 @@
 * JDK
 * Scala SDK
 
+***
+
 ## Installing Kafka binary
 To install Kafka binary on linux server, you can either download the package or execute below command directly from bash. Please note, the instructions are with 2.7.0 version, but should not differ for later versions. You can download latest stable version.
 
@@ -13,6 +15,8 @@ To install Kafka binary on linux server, you can either download the package or 
 2. Extract the contents of the package using below command. This can be put on any directory
 
 > `tar -xvzf kafka_2.13-2.7.0.tgz`
+
+***
 
 ## Useful scripts to trigger kafka functionalities(packaged)
 > * **Start Zookeeper Server:** `bin/zookeeper-server-start.sh config/zookeeper.properties`
@@ -28,5 +32,12 @@ ning`
 > `B��R,x���x����������������� HelloWorld:Y��x�<Lx�<L��������������HiH1ջ�x�^Ax�a���������������Ping�Ping<]U�lx�e?x�e?��������������Ping>p��x���x�����������������
                                                    Yo!!!!`
 
+***
 
+## How to bring up multiple brokers on same host with packaged scripts?
+To bring up multiple brokers on the same server, you need to provide unique log directory and port number.
+* Create multiple copies of `config/server.properties` file and update `log.dirs` with unique location per broker
+* You also need to provide unique port, to do that, either add an entry to properties file like `port=9091` or while bringing up server using command, provide port number like below:
+
+`bin/kafka-server-start.sh config/server-3.properties --override port=9093`
 
