@@ -14,3 +14,6 @@ Provide the IP address in producer config in your code.
 **Note:** After this, if you get localDomain resolution exception, edit your server properties and enable `listeners` property with below syntax
 
 `listeners=PLAINTEXT://<ip_address>:<port_number>`
+
+### Java setup
+https://medium.com/@pierre.viara/install-java-on-windows-10-linux-subsystem-875f1f286ee8
