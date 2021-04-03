@@ -11,7 +11,7 @@ To get IP address of your Ubuntu machine, execute below command in Ubuntu shell:
 
 Provide the IP address in producer config in your code.
 
-**Note:** After this, if you get localDomain resolution exception, edit your server properties and enable `listeners` property with below syntax
+**Note:** After this, if you get `java.net.UnknownHostException: xxxx.localdomain` exception, edit your server properties and enable `listeners` property with below syntax
 
 `listeners=PLAINTEXT://<ip_address>:<port_number>`
 
