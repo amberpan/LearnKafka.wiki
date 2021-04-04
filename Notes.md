@@ -1,1 +1,1 @@
-### 2 phase commit is not possible with Kafka. Alternative: https://microservices.io/patterns/data/transactional-outbox.html 
+2 phase commit is not possible with Kafka. Alternative: https://microservices.io/patterns/data/transactional-outbox.html 
